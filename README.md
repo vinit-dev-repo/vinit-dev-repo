@@ -1,6 +1,6 @@
 # Vinit
 
-I have been building software for more than 15 years, most of it in Java on systems where latency and correctness are the requirement rather than a goal. My current work is AI systems a business can audit: answers that cite their sources, strict separation of each customer's data, and models that can be replaced without rewriting the application around them.
+I have been building software for more than 16 years, most of it in Java on systems where latency and correctness are the requirement rather than a goal. My current work is AI systems a business can audit: answers that cite their sources, strict separation of each customer's data, and models that can be replaced without rewriting the application around them.
 
 ## Current work
 
