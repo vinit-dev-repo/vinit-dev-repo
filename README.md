@@ -6,13 +6,11 @@ I have been building software for more than 15 years, most of it in Java on syst
 
 **[ai-solution-accelerator](https://github.com/vinit-dev-repo/ai-solution-accelerator)**: a Python framework of reusable, tested modules for building governed AI assistants. Every external dependency (model, vector store, identity) sits behind a port with a conformance suite, so a provider is a configuration choice. It runs three ways from the same code: fully offline, live against Claude or OpenAI, and on PostgreSQL with pgvector. The public repository is a showcase; the full source is private.
 
-**LearnAIConcepts**: a tutorial programme with one rule, that every command is run before it is published. The code extracted from the certified chapters is public:
+**LearnAIConcepts**: a tutorial programme with one rule, that every command is run before it is published. Three books so far, kept in a private repository while they are being written:
 
-- [awsbook](https://github.com/vinit-dev-repo/awsbook): AWS, 117 chapters, each service built in the Console, with the CLI and as a CloudFormation template.
-- [kubebook](https://github.com/vinit-dev-repo/kubebook): Kubernetes, 48 chapters, run in order on kind on both Windows and Ubuntu.
-- [pythonbook](https://github.com/vinit-dev-repo/pythonbook): Python, from the language itself through diagnostics, databases and web applications to practice projects.
-
-**[exit-trading](https://github.com/vinit-dev-repo/exit-trading)**: a Spring Boot 3 console that schedules and places orders across managed accounts in fixed auction windows. Requests are built ahead of the window and dispatched on a high-resolution timer, and every execution, failure and admin action is written to an audit trail.
+- AWS, 117 chapters, each service built in the Console, with the CLI and as a CloudFormation template.
+- Kubernetes, 48 chapters, run in order on kind on both Windows and Ubuntu.
+- Python, from the language itself through diagnostics, databases and web applications to practice projects.
 
 ## How I work
 
