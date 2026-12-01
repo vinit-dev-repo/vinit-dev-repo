@@ -14,6 +14,8 @@ I have been building software for more than 15 years, most of it in Java on syst
 
 **[OopsToAha](https://github.com/vinit-dev-repo/oopstoaha)**: a gamified learning portal on Spring Boot and Next.js, built so that progress cannot be inflated: reading time is measured on the server, and each lesson and flashcard answer pays once.
 
+**[TradeSage](https://github.com/vinit-dev-repo/tradesage)**: a local research and labelling tool for Indian equities on FastAPI and PostgreSQL: a chart, a screener that combines conditions across groups, and a bar-by-bar replay with the later bars hidden. It runs on one machine and places no orders.
+
 Each of these is a public showcase of a private codebase: diagrams drawn from the code, sample modules with their tests, and a plain account of what is built and what is not.
 
 **LearnAIConcepts**: a tutorial programme with one rule, that every command is run before it is published. Three books so far, kept in a private repository while they are being written:
@@ -34,7 +36,7 @@ Each of these is a public showcase of a private codebase: diagrams drawn from th
 | Area | Tools |
 |---|---|
 | Languages | Java, Python, TypeScript, SQL |
-| Back end | Spring Boot, Spring Security, Spring Modulith, Flyway, PostgreSQL, Redis |
+| Back end | Spring Boot, Spring Security, Spring Modulith, FastAPI, Flyway, PostgreSQL, Redis |
 | Front end | React, Next.js, Vite |
 | AI | RAG with citations, evidence checks on model output, guardrails and policy hooks, evals, Spring AI, Claude and OpenAI APIs, pgvector |
 | Cloud and platform | AWS, Kubernetes, Docker, GitHub Actions |
