@@ -18,6 +18,8 @@ I have been building software for more than 16 years, most of it in Java on syst
 
 Each of these is a public showcase of a private codebase: diagrams drawn from the code, sample modules with their tests, and a plain account of what is built and what is not.
 
+**[AI in One Picture](https://github.com/vinit-dev-repo/ai-in-one-picture)**: nine visual, runnable cheat sheets that go from Python to AI agents, by way of maths, statistics, machine learning, deep learning, computer vision, NLP and generative AI. Each sheet is taught as a story in which every request needs exactly one new idea, worked by hand with small numbers before it becomes code. Open source under the MIT licence, and every notebook opens in Colab.
+
 **LearnAIConcepts**: a tutorial programme with one rule, that every command is run before it is published. Three books so far, kept in a private repository while they are being written:
 
 - AWS, 117 chapters, each service built in the Console, with the CLI and as a CloudFormation template.
